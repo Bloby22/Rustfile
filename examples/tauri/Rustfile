@@ -1,0 +1,10 @@
+# Tauri app example
+
+dev:
+    npm run dev
+
+build:
+    npm run build
+
+check:
+    cargo check --manifest-path src-tauri/Cargo.toml
