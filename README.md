@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.png" alt="Rustfile icon" width="128" height="128" />
+
 # Rustfile
 
 **A simple task runner that reads a `Rustfile`**
