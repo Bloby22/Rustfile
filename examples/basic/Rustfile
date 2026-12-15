@@ -1,0 +1,7 @@
+# Basic example
+
+hello:
+    echo Hello from Rustfile
+
+build: hello
+    echo Building...
