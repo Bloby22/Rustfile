@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.rs text linguist-detectable=true
+*.md text
+*.yml text
